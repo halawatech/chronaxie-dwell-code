@@ -1,8 +1,12 @@
 # Spike-Initiation Dwell Time — simulation code
 
-Code and data for *How Much of Chronaxie Is Spike-Initiation Dwell? Closed
-Forms, a Hodgkin–Huxley Test and the Limits of Strength–Duration
-Measurements*.
+Code and data for *How Much of Chronaxie Is Spike-Initiation Dwell? A Test
+Using Strength–Duration Curves and First-Spike Latency*.
+
+This repository holds the original simulations. The scripts for Fig. 4 and
+Tables S3–S5 of the paper are not included here. They are supplied with the
+article as Online Resource 2, together with the current plotting code (labels
+and legends changed in some figures, the data did not).
 
 ## Environment
 
@@ -18,8 +22,8 @@ python fig3_duration.py
 
 Run each script from this folder. It writes its figure (PDF and PNG) and,
 where applicable, a JSON file with the numbers quoted in the paper. The
-`_out_*.json` files in this repository are the outputs used for the
-manuscript.
+`_out_*.json` files in this repository are the outputs used for the figures
+and tables listed below.
 
 ## Layout
 
@@ -94,10 +98,10 @@ MIT License (see `LICENSE`).
 
 If you use this code, please cite the accompanying article:
 
-How much of chronaxie is spike-initiation dwell? Closed forms, a
-Hodgkin–Huxley test and the limits of strength–duration measurements.
+How much of chronaxie is spike-initiation dwell? A test using
+strength–duration curves and first-spike latency.
 Manuscript submitted for publication.
 
-The code used for the paper (v1.0.0) is archived on Zenodo:
-https://doi.org/10.5281/zenodo.23599602. This section will be updated with
-the journal reference once available.
+The original simulations (v1.0.0) are archived on Zenodo under an earlier
+title of the paper: https://doi.org/10.5281/zenodo.23599602. This section
+will be updated with the journal reference once available.
